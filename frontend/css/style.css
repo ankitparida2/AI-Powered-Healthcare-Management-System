@@ -1,0 +1,185 @@
+
+/* Hero Section */
+
+.hero-section {
+    background-color: #f0f7ff;
+    padding: 100px 0;
+}
+
+/* Hero Card */
+
+.hero-card {
+    background-color: white;
+    padding: 40px 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Medical Icon */
+
+.medical-icon {
+    width: 85px;
+    height: 85px;
+    background-color: #0d6efd;
+    color: white;
+    font-size: 60px;
+    line-height: 85px;
+    border-radius: 50%;
+    margin: auto;
+}
+
+/* About Section */
+
+.about-section {
+    background-color: #ffffff;
+}
+
+.about-section h2 {
+    color: #0b2545;
+    line-height: 1.4;
+}
+
+.about-card {
+    background-color: #f0f7ff;
+    padding: 60px 30px;
+    border-radius: 15px;
+    min-height: 280px;
+}
+
+/* Services Section */
+.services-section {
+    background-color: #f0f7ff;
+}
+
+.services-section h2 {
+    color: #0b2545;
+}
+
+.service-card {
+    background-color: #ffffff;
+    padding: 35px 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.service-icon {
+    font-size: 45px;
+}
+
+/* Doctors Section */
+.doctors-section {
+    background-color: #ffffff;
+}
+
+.doctors-section h2 {
+    color: #0b2545;
+}
+
+.doctor-card {
+    background-color: #f0f7ff;
+    padding: 35px 25px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.doctor-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.doctor-avatar {
+    font-size: 65px;
+}
+
+/* Contact Section */
+.contact-section {
+    background-color: #f0f7ff;
+}
+
+.contact-section h2 {
+    color: #0b2545;
+}
+
+.contact-info,
+.contact-form {
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 15px;
+    height: 100%;
+}
+
+.contact-info p {
+    margin-bottom: 20px;
+    color: #555555;
+}
+
+.contact-form .form-control {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+/* Footer Section */
+.footer-section {
+    background-color: #0b2545;
+    color: #cbd5e1;
+    padding: 50px 0 20px;
+}
+
+.footer-section h3,
+.footer-section h5 {
+    margin-bottom: 20px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+}
+
+/* Login and Register Tabs */
+
+.login-card .nav-pills {
+    background-color: #f0f7ff;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.login-card .nav-pills .nav-link {
+    color: #0b2545;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.login-card .nav-pills .nav-link.active {
+    background-color: #0d6efd;
+    color: #ffffff;
+}
+
+.login-card .form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+.login-card button[type="button"] {
+    padding: 12px;
+    font-weight: 600;
+}

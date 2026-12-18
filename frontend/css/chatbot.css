@@ -1,0 +1,133 @@
+
+/* Floating Chat Button */
+.chatbot-toggle {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 65px;
+    height: 65px;
+    border: none;
+    border-radius: 50%;
+    background: #0d6efd;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+    z-index: 9999;
+}
+
+/* Chatbot Popup */
+.chatbot-popup {
+    display: none;
+    position: fixed;
+    bottom: 105px;
+    right: 25px;
+    width: 360px;
+    height: 480px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    z-index: 9999;
+    flex-direction: column;
+}
+
+/* Show Popup */
+.chatbot-popup.active {
+    display: flex;
+}
+
+/* Header */
+.chatbot-header {
+    background: #0d47a1;
+    color: white;
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chatbot-header h5 {
+    margin: 0;
+    font-size: 17px;
+}
+
+.chatbot-close {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* Chat Messages */
+.chatbot-messages {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    background: #f5f8ff;
+}
+
+.chat-message {
+    padding: 10px 13px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    max-width: 85%;
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.bot-message {
+    background: #e3edff;
+    color: #172b4d;
+    margin-right: auto;
+}
+
+.user-message {
+    background: #0d6efd;
+    color: white;
+    margin-left: auto;
+}
+
+/* Input Area */
+.chatbot-input-area {
+    display: flex;
+    padding: 12px;
+    gap: 8px;
+    border-top: 1px solid #ddd;
+}
+
+.chatbot-input-area input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    outline: none;
+}
+
+.chatbot-send {
+    border: none;
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    background: #0d6efd;
+    color: white;
+    cursor: pointer;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .chatbot-popup {
+        width: calc(100% - 30px);
+        height: 70vh;
+        right: 15px;
+        bottom: 95px;
+    }
+
+    .chatbot-toggle {
+        right: 15px;
+        bottom: 15px;
+    }
+}
